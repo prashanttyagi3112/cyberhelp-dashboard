@@ -1,0 +1,4 @@
+# Plain candidate data (pay, contact details). Never commit it; only data/records.enc (encrypted) is committed.
+data/*.json
+*.xlsx
+__pycache__/
